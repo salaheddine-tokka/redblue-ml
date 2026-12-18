@@ -3,8 +3,7 @@ from generate_dataset import DATA, clean_sandbox, run_one
 
 import pandas as pd
 
-RATES = [20, 10, 5, 2]  # fichiers/s, de plus en plus discret
-
+RATES = [20, 5, 2, 1, 0.5, 0.3]  # fichiers/s, de plus en plus discret
 
 def main():
     frames = []
