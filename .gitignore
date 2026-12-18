@@ -1,5 +1,6 @@
-venv/
+venv*/
 __pycache__/
 *.pyc
 sandbox/
-venv312/
+data/_tmp.csv
+.vscode/
